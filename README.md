@@ -20,7 +20,7 @@ In this lab, you learned about the basic building block of sequential circuits: 
 * Because it will result to an error when synthesizing due to a combinatorial loop.
 
 ### What is the meaning of always @(*) in a sensitivity block?
-* It is used to infinitely run the contents within it based on the parameters within the parentheses.
+* It is used to create a sensitivty block that infers the values used within the block and is sensitive to those values.
 
 ### What importance is memory to digital circuits?
-* It is so that the output can persist even when the input aren't in the circuit anymore. 
+* It is so that the output can persist even when the input aren't in the circuit anymore which is used for many logic circuits. 
